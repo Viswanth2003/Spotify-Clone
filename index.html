@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone with Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Registration Form -->
+<div class="form-container" id="registerForm">
+    <h2>Register</h2>
+    <input type="text" id="regUsername" placeholder="Enter Username" required>
+    <input type="password" id="regPassword" placeholder="Enter Password" required>
+    <button onclick="registerUser()">Register</button>
+    <p>Already registered? <button class="link-btn" onclick="showLogin()">Login here</button></p>
+</div>
+
+<!-- Login Form -->
+<div class="form-container" id="loginForm" style="display:none;">
+    <h2>Login</h2>
+    <input type="text" id="loginUsername" placeholder="Enter Username" required>
+    <input type="password" id="loginPassword" placeholder="Enter Password" required>
+    <button onclick="loginUser()">Login</button>
+    <p>New user? <button class="link-btn" onclick="showRegister()">Register here</button></p>
+</div>
+
+<!-- Main Website (hidden until login) -->
+<div id="mainContent" style="display:none;">
+    <nav class="navbar">
+        <div class="logo">
+            <img class="img" src="/images/logo.png" width="50" height="50"> spotify
+        </div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><button class="logout-btn" onclick="logoutUser()">Logout</button></li>
+        </ul>
+    </nav>
+    <h1 style="padding:20px;">Welcome to Spotify Clone 🎵</h1>
+    <div class="heroes">
+        <div class="card">
+            <img src="/images/images.webp" alt="PSPK">
+            <button  onclick="openSongs('pspk')">PSPK SONGS</button>
+        </div>
+
+        <div class="card">
+            <img src="/images/ntr.jpg" alt="NTR">
+            <button onclick="openSongs('ntr')">NTR SONGS</button>
+        </div>
+
+        <div class="card">
+            <img src="/images/pb.jpg" alt="PB">
+            <button onclick="openSongs('pb')">PB SONGS</button>
+        </div>
+
+        <div class="card">
+            <img src="/images/aa.jpg" alt="AA">
+            <button onclick="openSongs('aa')">AA SONGS</button>
+        </div>
+
+        <div class="card">
+            <img src="/images/RC.jpg" alt="RC">
+            <button onclick="openSongs('rc')">RC SONGS</button>
+        </div>
+
+        <div class="card">
+            <img src="/images/mbr.jpg" alt="MB">
+            <button onclick="openSongs('mb')">MB SONGS</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
